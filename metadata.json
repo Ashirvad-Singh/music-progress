@@ -1,0 +1,6 @@
+{
+  "name": "Music Prowess",
+  "description": "Your Complete Musical Journey: From Learning to Performing. Music classes in Vocals, Guitar, Keyboard, Tabla, and Cajon at Prateek Wisteria, Sector 77, Noida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

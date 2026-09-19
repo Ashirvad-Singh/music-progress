@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-brand: 'Cinzel', serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --color-brand-cream: #F6F2E9;
+  --color-brand-dark: #1F2023;
+  --color-brand-slate: #464A53;
+  --color-brand-gold: #C5A859;
+  --color-brand-gold-light: #DFCA88;
+}
+
+/* Custom scrollbar and smooth transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #C5A859;
+  color: #19191B;
+}
