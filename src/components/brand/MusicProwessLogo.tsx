@@ -30,13 +30,13 @@ export const CrownEmblem: React.FC<{
       src="/assets/royal-crown-vintage-logo.png"
       srcSet="/assets/royal-crown-vintage-logo.png 1x, /assets/royal-crown-vintage-logo.png 2x"
       alt={alt}
-      width={400}
-      height={380}
+      width={512}
+      height={512}
       loading="eager"
       decoding="async"
       className={`object-contain ${className}`}
       style={{
-        aspectRatio: "400 / 380",
+        aspectRatio: "1 / 1",
         filter: "drop-shadow(0 2px 6px rgba(0, 0, 0, 0.18))",
       }}
     />

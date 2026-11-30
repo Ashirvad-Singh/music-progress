@@ -48,18 +48,18 @@ export const OfficialLogo: React.FC<OfficialLogoProps> = ({
 
   const isDark = theme === "dark";
 
-  // Official logo image element matching the exact uploaded Royal Crown Vintage Logo (1).png
+  // Official logo image element matching the exact uploaded Royal Crown Vintage Logo
   const renderLogoImage = (imgSizeClass: string, additionalClasses = "") => (
     <img
       src={royalCrownVintageLogo}
       alt="Music Prowess Official Royal Crown Logo"
-      width={400}
-      height={380}
+      width={512}
+      height={512}
       loading={priority ? "eager" : "lazy"}
       decoding="async"
       className={`object-contain transition-transform duration-300 ${imgSizeClass} ${additionalClasses}`}
       style={{
-        aspectRatio: "400 / 380",
+        aspectRatio: "1 / 1",
         filter: isDark 
           ? "drop-shadow(0 2px 8px rgba(197, 168, 89, 0.25))" 
           : "drop-shadow(0 1px 3px rgba(0, 0, 0, 0.12))",
