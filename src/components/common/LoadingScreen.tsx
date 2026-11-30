@@ -132,7 +132,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onComplete }) => {
       <div className="w-full max-w-4xl flex items-center justify-between z-20 pt-1 sm:pt-2">
         {/* Official Royal Crown Logo */}
         <div className="flex items-center gap-2 sm:gap-3">
-          <OfficialLogo size="sm" variant="horizontal" theme="dark" showTagline={false} priority />
+          <OfficialLogo size="md" variant="emblem" theme="dark" showTagline={false} hideText={true} priority />
           <span className="hidden md:inline-block h-3.5 w-px bg-[#2F333E]" />
           <span className="hidden md:inline-block text-[11px] uppercase tracking-[0.2em] text-[#C5A859] font-medium">
             Sector 77, Noida

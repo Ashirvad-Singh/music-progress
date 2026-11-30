@@ -46,11 +46,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDemoModal }) => {
             aria-label="Music Prowess Home"
           >
             <OfficialLogo
-              size="sm"
-              variant="horizontal"
+              size="md"
+              variant="emblem"
               theme={isScrolled ? "light" : "dark"}
               priority
               showTagline={false}
+              hideText={true}
             />
           </a>
 

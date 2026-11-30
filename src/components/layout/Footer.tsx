@@ -23,7 +23,7 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Brand Column */}
           <div className="md:col-span-6 space-y-4">
             <div className="flex items-center">
-              <OfficialLogo size="sm" variant="horizontal" theme="dark" showTagline={false} />
+              <OfficialLogo size="md" variant="emblem" theme="dark" showTagline={false} hideText={true} />
             </div>
             <p className="text-xs text-[#B39040] uppercase tracking-[0.18em] font-semibold">
               {SITE_CONFIG.tagline} • Sector 77, Noida

@@ -8,6 +8,7 @@ export interface OfficialLogoProps {
   className?: string;
   showTagline?: boolean;
   priority?: boolean;
+  hideText?: boolean;
 }
 
 export const OfficialLogo: React.FC<OfficialLogoProps> = ({
@@ -15,17 +16,18 @@ export const OfficialLogo: React.FC<OfficialLogoProps> = ({
   variant = "horizontal",
   theme = "light",
   className = "",
-  showTagline = true,
+  showTagline = false,
   priority = false,
+  hideText = true,
 }) => {
-  // Aspect ratio for Royal Crown Vintage Logo (800x760 ~ 1.0526)
+  // Sized up to ensure the detailed emblem and inscribed "MUSIC PROWESS" banner are prominently legible
   const emblemDimensions = {
-    xs: "w-8 h-auto max-h-8",
-    sm: "w-10 h-auto max-h-10 sm:w-11 sm:max-h-11",
-    md: "w-14 h-auto max-h-14",
-    lg: "w-18 h-auto max-h-18 sm:w-20 sm:max-h-20",
-    xl: "w-24 h-auto max-h-24 sm:w-28 sm:max-h-28",
-    hero: "w-24 h-auto max-h-24 sm:w-28 sm:max-h-28 md:w-32 md:max-h-32",
+    xs: "w-10 h-10 max-h-10",
+    sm: "w-14 h-14 sm:w-16 sm:h-16",
+    md: "w-18 h-18 sm:w-20 sm:h-20",
+    lg: "w-24 h-24 sm:w-28 sm:h-28",
+    xl: "w-32 h-32 sm:w-36 sm:h-36",
+    hero: "w-36 h-36 sm:w-44 sm:h-44 md:w-52 md:h-52",
   };
 
   const titleSizes = {
@@ -76,6 +78,13 @@ export const OfficialLogo: React.FC<OfficialLogoProps> = ({
   }
 
   if (variant === "full") {
+    if (hideText) {
+      return (
+        <div className={`inline-flex items-center justify-center ${className}`}>
+          {renderLogoImage(emblemDimensions[size])}
+        </div>
+      );
+    }
     return (
       <div className={`flex flex-col items-center text-center ${className}`}>
         {renderLogoImage(emblemDimensions[size])}
@@ -102,6 +111,14 @@ export const OfficialLogo: React.FC<OfficialLogoProps> = ({
   }
 
   // Horizontal variant (for navbar and mobile menu)
+  if (hideText) {
+    return (
+      <div className={`inline-flex items-center ${className}`}>
+        {renderLogoImage(emblemDimensions[size], "hover:scale-105")}
+      </div>
+    );
+  }
+
   return (
     <div className={`inline-flex items-center gap-2.5 sm:gap-3.5 ${className}`}>
       <div className="flex-shrink-0">
