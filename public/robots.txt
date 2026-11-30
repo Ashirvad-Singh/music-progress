@@ -1,3 +1,6 @@
+# User-agent configuration for search engine crawlers and AI assistants
 User-agent: *
 Allow: /
+
+# Direct links to sitemap and LLM documentation
 Sitemap: https://www.musicprowess.com/sitemap.xml
