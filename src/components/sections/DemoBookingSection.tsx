@@ -80,7 +80,9 @@ Please let me know the available trial slot. Thank you!`;
             <div className="pt-2 flex flex-wrap items-center gap-5 text-xs text-[#666D7A] border-t border-[#EAE4D9] pt-5">
               <div className="flex items-center gap-1.5">
                 <Phone className="w-3.5 h-3.5 text-[#B39040]" />
-                <span className="font-medium text-[#141518]">+91 98719 97081</span>
+                <span className="font-medium text-[#141518]">
+                  {SITE_CONFIG.contact.phoneDisplay} (Primary) · {SITE_CONFIG.contact.secondaryPhone} (Secondary)
+                </span>
               </div>
               <div className="flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-[#B39040]" />

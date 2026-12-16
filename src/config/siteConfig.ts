@@ -30,9 +30,11 @@ export const SITE_CONFIG = {
   },
 
   contact: {
-    phone: "+91 98719 97081",
-    phoneDisplay: "+91 98719 97081",
-    whatsappRaw: "919871997081",
+    phone: "+91 93117 40081",
+    phoneDisplay: "+91 93117 40081",
+    whatsappRaw: "919311740081",
+    secondaryPhone: "+91 98719 97081",
+    secondaryPhoneRaw: "919871997081",
     email: "contact@musicprowess.com",
     website: "www.musicprowess.com",
     websiteUrl: "https://www.musicprowess.com",
@@ -51,11 +53,11 @@ export const SITE_CONFIG = {
   },
 
   whatsappLinks: {
-    generalEnquiry: "https://wa.me/919871997081?text=Hello%20Music%20Prowess!%20I%20want%20to%20know%20more%20about%20your%20music%20classes%20and%20studio%20in%20Sector%2077%2C%20Noida.",
+    generalEnquiry: "https://wa.me/919311740081?text=Hello%20Music%20Prowess!%20I%20want%20to%20know%20more%20about%20your%20music%20classes%20and%20studio%20in%20Sector%2077%2C%20Noida.",
     bookDemo: (programName?: string) => 
       programName 
-        ? `https://wa.me/919871997081?text=Hi%20Music%20Prowess!%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class%20for%20${encodeURIComponent(programName)}%20at%20Sector%2077%2C%20Noida.%20Please%20let%20me%20know%20the%20available%20slots.`
-        : "https://wa.me/919871997081?text=Hi%20Music%20Prowess!%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class%20at%20your%20Sector%2077%2C%20Noida%20studio.%20Please%20share%20available%20slots.",
+        ? `https://wa.me/919311740081?text=Hi%20Music%20Prowess!%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class%20for%20${encodeURIComponent(programName)}%20at%20Sector%2077%2C%20Noida.%20Please%20let%20me%20know%20the%20available%20slots.`
+        : "https://wa.me/919311740081?text=Hi%20Music%20Prowess!%20I%20would%20like%20to%20book%20a%20Free%20Demo%20Class%20at%20your%20Sector%2077%2C%20Noida%20studio.%20Please%20share%20available%20slots.",
   },
 
   // Exactly 5 instruments featured on the poster
