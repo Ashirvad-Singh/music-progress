@@ -86,10 +86,7 @@ export const Footer: React.FC<FooterProps> = ({
               {SITE_CONFIG.location.apartment}, {SITE_CONFIG.location.sector}, Noida
             </p>
             <p className="text-xs font-medium text-white">
-              {SITE_CONFIG.contact.phoneDisplay} (Primary)
-            </p>
-            <p className="text-xs font-medium text-white">
-              {SITE_CONFIG.contact.secondaryPhone} (Secondary)
+              {SITE_CONFIG.contact.phoneDisplay}
             </p>
 
             <div className="pt-2 flex flex-col gap-2">

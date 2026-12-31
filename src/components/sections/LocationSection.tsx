@@ -64,13 +64,7 @@ export const LocationSection: React.FC<LocationSectionProps> = ({
                   rel="noopener noreferrer"
                   className="font-brand font-semibold text-lg text-[#141518] hover:text-[#B39040] transition-colors inline-block"
                 >
-                  {SITE_CONFIG.contact.phoneDisplay} (Primary)
-                </a>
-                <a
-                  href={`tel:${SITE_CONFIG.contact.secondaryPhoneRaw}`}
-                  className="block text-sm font-medium text-[#141518] hover:text-[#B39040] transition-colors mt-1"
-                >
-                  {SITE_CONFIG.contact.secondaryPhone} (Secondary)
+                  {SITE_CONFIG.contact.phoneDisplay}
                 </a>
                 <p className="text-xs text-[#666D7A] mt-0.5 font-sans">
                   Direct contact with Founder & Lead Mentor Manoj Punj

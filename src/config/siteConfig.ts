@@ -35,8 +35,6 @@ export const SITE_CONFIG = {
     phone: "+91 93117 40081",
     phoneDisplay: "+91 93117 40081",
     whatsappRaw: PRIMARY_WHATSAPP_RAW,
-    secondaryPhone: "+91 98719 97081",
-    secondaryPhoneRaw: "919871997081",
     email: "contact@musicprowess.com",
     website: "www.musicprowess.com",
     websiteUrl: "https://www.musicprowess.com",

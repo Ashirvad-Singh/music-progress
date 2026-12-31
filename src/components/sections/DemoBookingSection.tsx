@@ -81,7 +81,7 @@ Please let me know the available trial slot. Thank you!`;
               <div className="flex items-center gap-1.5">
                 <Phone className="w-3.5 h-3.5 text-[#B39040]" />
                 <span className="font-medium text-[#141518]">
-                  {SITE_CONFIG.contact.phoneDisplay} (Primary) · {SITE_CONFIG.contact.secondaryPhone} (Secondary)
+                  {SITE_CONFIG.contact.phoneDisplay}
                 </span>
               </div>
               <div className="flex items-center gap-1.5">

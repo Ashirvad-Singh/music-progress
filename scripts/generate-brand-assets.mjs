@@ -271,7 +271,7 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" wi
     Music Classes &amp; Studio • Sector 77, Noida
   </text>
   <text x="600" y="565" text-anchor="middle" fill="#7C8494" font-family="'Liberation Sans', sans-serif" font-size="15" letter-spacing="1">
-    Vocals • Guitar • Keyboard • Tabla • Cajon • +91 98719 97081
+    Vocals • Guitar • Keyboard • Tabla • Cajon • +91 93117 40081
   </text>
 </svg>`;
 
